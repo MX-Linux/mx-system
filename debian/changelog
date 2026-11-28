@@ -2,8 +2,10 @@ mx-system (26.11.1mx25) mx; urgency=medium
 
   * remove vm.dirty_bytes override
   * set new value exclusively for removable media on usb
+  * dkms wrapper - create signing key for module signing ony
+  * mx-dkms-newkey: create own dkms signing key on installed system 
 
- -- Dolphin Oracle <dolphinoracle@gmail.com>  Mon, 09 Nov 2026 19:39:33 -0500
+ -- Dolphin Oracle <dolphinoracle@gmail.com>  Sat, 28 Nov 2026 16:38:57 -0500
 
 mx-system (26.09.06mx25) mx; urgency=medium
 
