@@ -15,7 +15,7 @@
 #   mx-dkms-newkey [--yes] [--root DIR]
 #
 # Called by the installer: live-to-installed runs it with --yes --root for
-# the installed system (no chroot needed).
+# the installed system mounted at DIR.
 #
 # part of mx-system, fehlix@mxlinux.org November 2026
 
